@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_MAPPY
+
 #include "mappy.h"
 
 // ============================================================================
@@ -570,3 +573,4 @@ const hiscore_region_S *mappy::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_MAPPY

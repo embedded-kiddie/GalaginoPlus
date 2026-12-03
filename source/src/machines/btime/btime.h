@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_BTIME
+
 #ifndef BTIME_H
 #define BTIME_H
 
@@ -182,3 +185,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_BTIME

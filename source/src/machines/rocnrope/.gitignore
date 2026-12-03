@@ -1,0 +1,6 @@
+*
+!.gitignore
+!rocnrope_dipswitches.h
+!rocnrope_logo.h
+!rocnrope.cpp
+!rocnrope.h

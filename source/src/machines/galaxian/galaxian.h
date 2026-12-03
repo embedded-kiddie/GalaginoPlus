@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_GALAXIAN
+
 #ifndef GALAXIAN_H
 #define GALAXIAN_H
 
@@ -70,3 +73,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_GALAXIAN

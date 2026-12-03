@@ -1,0 +1,6 @@
+*
+!.gitignore
+!turtles_dipswitches.h
+!turtles_logo.h
+!turtles.cpp
+!turtles.h

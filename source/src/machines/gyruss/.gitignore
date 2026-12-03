@@ -1,0 +1,6 @@
+*
+!.gitignore
+!gyruss_logo.h
+!gyruss.cpp
+!gyruss.h
+!gyruss_dipswitches.h

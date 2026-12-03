@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_CIRCUSC
+
 #include "circusc.h"
 
 void circusc::reset() {
@@ -396,3 +399,4 @@ void circusc::render_row(short row) {
 
   render_tiles(row, 1);
 }
+#endif // ENABLE_CIRCUSC

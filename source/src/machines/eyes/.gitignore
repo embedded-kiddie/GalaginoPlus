@@ -1,0 +1,6 @@
+*
+!.gitignore
+!eyes_dipswitches.h
+!eyes_logo.h
+!eyes.cpp
+!eyes.h

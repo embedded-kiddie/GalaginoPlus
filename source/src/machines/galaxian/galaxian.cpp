@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_GALAXIAN
+
 #include "galaxian.h"
 
 unsigned char galaxian::opZ80(unsigned short Addr) {
@@ -412,3 +415,4 @@ void galaxian::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_GALAXIAN

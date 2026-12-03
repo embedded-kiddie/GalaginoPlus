@@ -1,0 +1,6 @@
+*
+!.gitignore
+!pooyan_dipswitches.h
+!pooyan_logo.h
+!pooyan.cpp
+!pooyan.h

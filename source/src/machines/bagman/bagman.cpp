@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_BAGMAN
+
 #include "bagman.h"
 
 unsigned char bagman::opZ80(unsigned short Addr) {
@@ -287,3 +290,4 @@ void bagman::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS*sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_BAGMAN

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_LIZWIZ
+
 #ifndef LIZWIZ_H
 #define LIZWIZ_H
 
@@ -42,3 +45,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_LIZWIZ

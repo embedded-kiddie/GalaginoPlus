@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_POOYAN
+
 #include "pooyan.h"
 
 unsigned char pooyan::opZ80(unsigned short Addr) {
@@ -440,3 +443,4 @@ void pooyan::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_POOYAN

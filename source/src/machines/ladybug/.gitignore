@@ -1,0 +1,6 @@
+*
+!.gitignore
+!ladybug_dipswitches.h
+!ladybug_logo.h
+!ladybug.cpp
+!ladybug.h

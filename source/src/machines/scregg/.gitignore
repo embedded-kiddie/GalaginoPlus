@@ -1,0 +1,6 @@
+*
+!.gitignore
+!scregg_dipswitches.h
+!scregg_logo.h
+!scregg.cpp
+!scregg.h

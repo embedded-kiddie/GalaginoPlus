@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_DKONG
+
 #include "dkong.h"
 
 void dkong::reset() { 
@@ -384,3 +387,4 @@ void dkong::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS*sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_DKONG

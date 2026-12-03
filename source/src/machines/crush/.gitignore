@@ -1,0 +1,6 @@
+*
+!.gitignore
+!crush_dipswitches.h
+!crush_logo.h
+!crush.cpp
+!crush.h

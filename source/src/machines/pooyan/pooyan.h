@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_POOYAN
+
 #ifndef POOYAN_H
 #define POOYAN_H
 
@@ -109,3 +112,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_POOYAN

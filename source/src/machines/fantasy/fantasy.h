@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_FANTASY
+
 #ifndef FANTASY_H
 #define FANTASY_H
 
@@ -51,3 +54,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_FANTASY

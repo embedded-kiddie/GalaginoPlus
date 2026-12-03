@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_BNJ
+
 #include "bnj.h"
 
 // ---------------------------------------------------------------------------
@@ -429,3 +432,4 @@ const hiscore_region_S *bnj::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_BNJ

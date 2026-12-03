@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_SCREGG
+
 #ifndef SCREGG_H
 #define SCREGG_H
 
@@ -59,3 +62,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_SCREGG

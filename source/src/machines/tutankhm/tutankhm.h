@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_TUTANKHM
+
 #ifndef TUTANKHM_H
 #define TUTANKHM_H
 
@@ -98,3 +101,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_TUTANKHM

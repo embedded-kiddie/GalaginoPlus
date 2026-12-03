@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_XEVIOUS
+
 #ifndef XEVIOUS_H
 #define XEVIOUS_H
 
@@ -176,3 +179,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_XEVIOUS

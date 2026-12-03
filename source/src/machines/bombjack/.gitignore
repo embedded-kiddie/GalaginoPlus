@@ -1,0 +1,6 @@
+*
+!.gitignore
+!bombjack_dipswitches.h
+!bombjack_logo.h
+!bombjack.cpp
+!bombjack.h

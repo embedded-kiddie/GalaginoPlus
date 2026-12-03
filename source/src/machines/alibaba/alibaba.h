@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_ALIBABA
+
 #ifndef ALIBABA_H
 #define ALIBABA_H
 
@@ -72,3 +75,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_ALIBABA

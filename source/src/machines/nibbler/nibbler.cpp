@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_NIBBLER
+
 #include "nibbler.h"
 
 static_assert(sizeof(nibbler_rom)==0x9000,"Unexpected Nibbler program ROM size");
@@ -119,3 +122,4 @@ void nibbler::render_row(short strip) {
     }
   }
 }
+#endif // ENABLE_NIBBLER

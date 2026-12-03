@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_PBACTION
+
 #ifndef PBACTION_H
 #define PBACTION_H
 
@@ -128,3 +131,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_PBACTION

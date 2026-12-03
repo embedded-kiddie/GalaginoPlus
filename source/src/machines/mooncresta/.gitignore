@@ -1,0 +1,6 @@
+*
+!.gitignore
+!mooncresta_dipswitches.h
+!mooncresta_logo.h
+!mooncresta.cpp
+!mooncresta.h

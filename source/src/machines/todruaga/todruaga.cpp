@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_TODRUAGA
+
 #include "todruaga.h"
 
 // ============================================================================
@@ -614,3 +617,4 @@ const hiscore_region_S *todruaga::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_TODRUAGA

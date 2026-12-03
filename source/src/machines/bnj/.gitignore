@@ -1,0 +1,6 @@
+*
+!.gitignore
+!bnj_dipswitches.h
+!bnj_logo.h
+!bnj.cpp
+!bnj.h

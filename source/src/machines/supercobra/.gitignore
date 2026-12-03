@@ -1,0 +1,6 @@
+*
+!.gitignore
+!supercobra_dipswitches.h
+!supercobra_logo.h
+!supercobra.cpp
+!supercobra.h

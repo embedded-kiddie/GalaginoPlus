@@ -1,0 +1,6 @@
+*
+!.gitignore
+!theglob_dipswitches.h
+!theglob_logo.h
+!theglob.cpp
+!theglob.h

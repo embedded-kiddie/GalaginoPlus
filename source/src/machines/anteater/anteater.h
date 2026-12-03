@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_ANTEATER
+
 #ifndef anteater_H
 #define anteater_H
 
@@ -66,3 +69,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_ANTEATER

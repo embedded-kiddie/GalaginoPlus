@@ -1,0 +1,6 @@
+*
+!.gitignore
+!anteater_dipswitches.h
+!anteater_logoh
+!anteater.cpp
+!anteater.h

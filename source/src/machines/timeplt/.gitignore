@@ -1,0 +1,6 @@
+*
+!.gitignore
+!timeplt_dipswitches.h
+!timeplt_logo.h
+!timeplt.cpp
+!timeplt.h

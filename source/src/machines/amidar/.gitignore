@@ -1,0 +1,6 @@
+*
+!.gitignore
+!amidar_dipswitches.h
+!amidar_logo.h
+!amidar.cpp
+!amidar.h

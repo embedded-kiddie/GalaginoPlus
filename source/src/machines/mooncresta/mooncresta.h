@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_MOONCRESTA
+
 #ifndef MOONCRESTA_H
 #define MOONCRESTA_H
 
@@ -127,3 +130,4 @@ private:
   #endif
   };
   #endif
+  #endif // ENABLE_MOONCRESTA

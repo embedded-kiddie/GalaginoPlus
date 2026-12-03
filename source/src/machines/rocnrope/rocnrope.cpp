@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_ROCNROPE
+
 #include "rocnrope.h"
 
 void rocnrope::reset() {
@@ -418,3 +421,4 @@ void rocnrope::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_ROCNROPE

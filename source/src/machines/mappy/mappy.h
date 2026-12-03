@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_MAPPY
+
 #ifndef MAPPY_H
 #define MAPPY_H
 
@@ -135,3 +138,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_MAPPY

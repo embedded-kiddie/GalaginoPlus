@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_CIRCUSC
+
 #ifndef CIRCUSC_H
 #define CIRCUSC_H
 
@@ -138,3 +141,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_CIRCUSC

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_BTIME
+
 #include "btime.h"
 
 // ---------------------------------------------------------------------------
@@ -459,3 +462,4 @@ const hiscore_region_S *btime::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_BTIME

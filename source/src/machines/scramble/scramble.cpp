@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_SCRAMBLE
+
 #include "scramble.h"
 
 void scramble::start() {
@@ -551,3 +554,4 @@ void scramble::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_SCRAMBLE

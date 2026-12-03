@@ -1,0 +1,6 @@
+*
+!.gitignore
+!circusc_dipswitches.h
+!circusc_logo.h
+!circusc.cpp
+!circusc.h

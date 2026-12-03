@@ -1,0 +1,6 @@
+*
+!.gitignore
+!nibbler_dipswitches.h
+!nibbler_logo.h
+!nibbler.cpp
+!nibbler.h

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_VANGUARD
+
 #include "vanguard.h"
 #include "vanguard_samples.h"
 
@@ -175,3 +178,4 @@ void vanguard::render_row(short strip) {
     }
   }
 }
+#endif // ENABLE_VANGUARD

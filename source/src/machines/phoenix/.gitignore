@@ -1,0 +1,6 @@
+*
+!.gitignore
+!phoenix_dipswitches.h
+!phoenix_logo.h
+!phoenix.cpp
+!phoenix.h

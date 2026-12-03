@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_BOMBJACK
+
 #ifndef BOMBJACK_H
 #define BOMBJACK_H
 
@@ -84,3 +87,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_BOMBJACK

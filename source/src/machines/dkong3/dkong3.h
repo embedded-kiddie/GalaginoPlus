@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_DKONG3
+
 #ifndef DKONG3_H
 #define DKONG3_H
 
@@ -127,3 +130,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_DKONG3

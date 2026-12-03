@@ -1,0 +1,6 @@
+*
+!.gitignore
+!mrdo_dipswitches.h
+!mrdo_logo.h
+!mrdo.cpp
+!mrdo.h

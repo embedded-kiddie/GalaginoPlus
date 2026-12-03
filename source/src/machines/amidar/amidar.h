@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_AMIDAR
+
 #ifndef AMIDAR_H
 #define AMIDAR_H
 
@@ -58,3 +61,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_AMIDAR

@@ -1,0 +1,6 @@
+*
+!.gitignore
+!lizwiz_dipswitches.h
+!lizwiz_logo.h
+!lizwiz.cpp
+!lizwiz.h

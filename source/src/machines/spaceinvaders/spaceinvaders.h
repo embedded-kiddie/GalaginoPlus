@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_SPACE
+
 #ifndef SPACEINVADERS_H
 #define SPACEINVADERS_H
 
@@ -91,3 +94,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_SPACE

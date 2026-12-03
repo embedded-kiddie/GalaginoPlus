@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_PHOENIX
+
 #ifndef PHOENIX_H
 #define PHOENIX_H
 
@@ -98,3 +101,4 @@ private:
 };
 
 #endif // PHOENIX_H
+#endif // ENABLE_PHOENIX

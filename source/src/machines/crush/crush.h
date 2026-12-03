@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_CRUSH
+
 #ifndef crush_H
 #define crush_H
 
@@ -48,3 +51,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_CRUSH

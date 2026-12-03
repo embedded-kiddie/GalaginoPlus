@@ -1,0 +1,6 @@
+*
+!.gitignore
+!xevious_dipswitches.h
+!xevious_logo.h
+!xevious.cpp
+!xevious.h

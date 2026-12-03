@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_LADYBUG
+
 #include "ladybug.h"
 
 void ladybug::reset() {
@@ -372,3 +375,4 @@ void ladybug::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_LADYBUG

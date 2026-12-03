@@ -1,0 +1,6 @@
+*
+!.gitignore
+!scramble_dipswitches.h
+!scramble_logo.h
+!scramble.cpp
+!scramble.h

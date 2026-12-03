@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_THEGLOB
+
 #ifndef THEGLOB_H
 #define THEGLOB_H
 
@@ -68,3 +71,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_THEGLOB

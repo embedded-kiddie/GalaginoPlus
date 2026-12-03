@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_MRDO
+
 #ifndef MRDO_H
 #define MRDO_H
 
@@ -68,3 +71,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_MRDO

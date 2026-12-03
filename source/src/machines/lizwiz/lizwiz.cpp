@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_LIZWIZ
+
 #include "lizwiz.h"
 
 unsigned char lizwiz::opZ80(unsigned short Addr) {
@@ -116,3 +119,4 @@ const hiscore_region_S *lizwiz::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_LIZWIZ

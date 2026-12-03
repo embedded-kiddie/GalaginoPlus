@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_DIGDUG
+
 #include "digdug.h"
 
 void digdug::reset() { 
@@ -456,3 +459,4 @@ void digdug::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS*sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_DIGDUG

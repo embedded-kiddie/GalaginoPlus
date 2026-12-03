@@ -1,0 +1,6 @@
+*
+!.gitignore
+!starforce_dipswitches.h
+!starforce_logo.h
+!starforce.cpp
+!starforce.h

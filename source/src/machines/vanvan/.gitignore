@@ -1,0 +1,6 @@
+*
+!.gitignore
+!vanvan_dipswitches.h
+!vanvan_logo.h
+!vanvan.cpp
+!vanvan.h

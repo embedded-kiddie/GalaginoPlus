@@ -1,0 +1,6 @@
+*
+!.gitignore
+!vanguard_dipswitches.h
+!vanguard_logo.h
+!vanguard.cpp
+!vanguard.h

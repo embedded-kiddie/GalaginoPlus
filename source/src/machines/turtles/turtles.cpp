@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_TURTLES
+
 #include "turtles.h"
 
 void turtles::start() {
@@ -308,3 +311,4 @@ void turtles::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_TURTLES

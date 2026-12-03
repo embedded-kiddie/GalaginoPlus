@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_EYES
+
 #ifndef EYES_H
 #define EYES_H
 
@@ -41,3 +44,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_EYES

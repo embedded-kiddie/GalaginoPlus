@@ -1,0 +1,6 @@
+*
+!.gitignore
+!digdug_dipswitches.h
+!digdug_logo.h
+!digdug.cpp
+!digdug.h

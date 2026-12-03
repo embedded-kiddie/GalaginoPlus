@@ -1,9 +1,9 @@
 #ifndef _EMULATION_H_
 #define _EMULATION_H_
 
-#include "cpus/z80/Z80.h"
-#include "cpus/i8048/i8048.h"
-#include "cpus/m6809/m6809.h"
+#include "../cpus/z80/Z80.h"
+#include "../cpus/i8048/i8048.h"
+#include "../cpus/m6809/m6809.h"
 
 //#define DEBUG_TIMING
 

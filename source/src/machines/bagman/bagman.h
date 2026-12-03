@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_BAGMAN
+
 #ifndef BAGMAN_H
 #define BAGMAN_H
 
@@ -54,3 +57,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_BAGMAN

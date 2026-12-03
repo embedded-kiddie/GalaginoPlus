@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_MSPACMAN
+
 #ifndef MSPACMAN_H
 #define MSPACMAN_H
 
@@ -47,3 +50,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_MSPACMAN

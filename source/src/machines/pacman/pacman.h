@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_PACMAN
+
 #ifndef PACMAN_H
 #define PACMAN_H
 
@@ -55,3 +58,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_PACMAN

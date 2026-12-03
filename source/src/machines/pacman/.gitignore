@@ -1,0 +1,6 @@
+*
+!.gitignore
+!pacman_logo.h
+!pacman.cpp
+!pacman.h
+!pacman_dipswitches.h

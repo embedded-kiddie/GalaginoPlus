@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_STARFORCE
+
 #ifndef STARFORCE_H
 #define STARFORCE_H
 
@@ -84,3 +87,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_STARFORCE

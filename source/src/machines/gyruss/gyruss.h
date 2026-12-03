@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_GYRUSS
+
 #ifndef GYRUSS_H
 #define GYRUSS_H
 
@@ -184,3 +187,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_GYRUSS

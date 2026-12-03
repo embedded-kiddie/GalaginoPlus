@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_1942
+
 #include "1942.h"
 
 unsigned char _1942::opZ80(unsigned short Addr) {
@@ -493,3 +496,4 @@ void _1942::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS*sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_1942

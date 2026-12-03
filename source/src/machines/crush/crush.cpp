@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_CRUSH
+
 #include "crush.h"
 
 void crush::maketrax_protection_w(uint8_t data)
@@ -203,3 +206,4 @@ const signed char * crush::waveRom(unsigned char value) {
 const unsigned short *crush::logo(void) {
   return crush_logo;
 }
+#endif // ENABLE_CRUSH

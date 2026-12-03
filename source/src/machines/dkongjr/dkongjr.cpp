@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_DKONGJR
+
 #include "dkongjr.h"
 
 unsigned char dkongjr::rdI8048_xdm(struct i8048_state_S *state, unsigned char addr) {
@@ -299,3 +302,4 @@ const hiscore_region_S *dkongjr::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_DKONGJR

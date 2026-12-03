@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_FROGGER
+
 #ifndef FROGGER_H
 #define FROGGER_H
 
@@ -65,3 +68,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_FROGGER

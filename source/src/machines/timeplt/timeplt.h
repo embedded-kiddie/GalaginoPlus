@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_TIMEPLT
+
 #ifndef TIMEPLT_H
 #define TIMEPLT_H
 
@@ -106,3 +109,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_TIMEPLT

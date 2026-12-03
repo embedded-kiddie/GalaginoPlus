@@ -10,6 +10,9 @@
 // reso qui in portrait 208x256 dentro il framebuffer galagino 224x288, con la
 // rotazione 90 gradi cablata nella matematica dei tile (come galaxian).
 // ============================================================================
+#include "../../machines_config.h"
+#ifdef  ENABLE_PHOENIX
+
 #include "phoenix.h"
 
 #define FB_W        224     // larghezza framebuffer galagino
@@ -280,3 +283,4 @@ void Phoenix::render_row(short row) {
     }
   }
 }
+#endif // ENABLE_PHOENIX

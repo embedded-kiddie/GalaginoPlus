@@ -1,3 +1,4 @@
+#include "../machines_config.h"
 #include "audio.h"
 #include <math.h>
 
@@ -35,6 +36,13 @@ void Audio::init() {
 #else
   i2s_set_dac_mode(I2S_DAC_CHANNEL_RIGHT_EN);
 #endif  
+
+#ifdef  AUDIO_SHUTDOWN_PIN
+  // For some CYD models (such as those from ELEGOO and Freenove), it is necessary
+  // to disable the SC8002B's shutdown pin, which is enabled via a pull-up register
+  pinMode(AUDIO_SHUTDOWN_PIN, OUTPUT);
+  digitalWrite(AUDIO_SHUTDOWN_PIN, LOW);
+#endif
 
   generateSinusWave(256, sinusWaveBuffer, sizeof(sinusWaveBuffer)  / 2 );
 }
@@ -175,6 +183,7 @@ void Audio::transmit() {
 }
 
 void Audio::vanguard_render_buffer(void) {
+#if defined(ENABLE_VANGUARD) || defined(ENABLE_FANTASY) || defined(ENABLE_NIBBLER)
   const bool is_fantasy = machineType == MCH_FANTASY || machineType == MCH_NIBBLER;
   const uint8_t p0 = currentMachine->soundregs[0];
   const uint8_t p1 = currentMachine->soundregs[1];
@@ -330,6 +339,7 @@ void Audio::vanguard_render_buffer(void) {
     if (sample > 500) sample = 500; else if (sample < -500) sample = -500;
     valueToBuffer(i, sample);
   }
+#endif // ENABLE_VANGUARD or ENABLE_FANTASY or ENABLE_NIBBLER
 }
 
 void Audio::ay_render_buffer(void) {
@@ -460,6 +470,7 @@ void Audio::ay_render_buffer(void) {
 }
 
 void Audio::i8048_render_buffer(void) {
+#if defined(ENABLE_DKONG) || defined(ENABLE_DKONGJR)
   dkong *dkongMachine = static_cast<dkong*>(currentMachine);
 
   // render first buffer contents
@@ -508,9 +519,11 @@ void Audio::i8048_render_buffer(void) {
       
     valueToBuffer(i, value);
   }
+#endif // ENABLE_DKONG or ENABLE_DKONGJR
 }
 
 void Audio::sn76489_render_buffer(void) {
+#if defined(ENABLE_MRDO) || defined(ENABLE_LADYBUG) || defined(ENABLE_STARFORCE) || defined(ENABLE_VANVAN) || defined(ENABLE_CIRCUSC)
   const int sn_inc = 11;  // SN_CLOCK / SAMPLE_RATE
   
   // Volumi con hold
@@ -569,6 +582,7 @@ void Audio::sn76489_render_buffer(void) {
 
     valueToBuffer(i, sample);
   }
+#endif // ENABLE_MRDO or ENABLE_LADYBUG or ENABLE_STARFORCE or ENABLE_VANVAN or ENABLE_CIRCUSC
 }
 
 void Audio::namco_render_buffer(void) {
@@ -595,7 +609,7 @@ void Audio::namco_render_buffer(void) {
     snd_cnt[0] += snd_freq[0];
     snd_cnt[1] += snd_freq[1];
     snd_cnt[2] += snd_freq[2];
-    
+#ifdef GALAGA_H
     if(machineType == MCH_GALAGA) {
       galaga *galagaMachine = static_cast<galaga*>(currentMachine);
 
@@ -608,7 +622,9 @@ void Audio::namco_render_buffer(void) {
         galagaMachine->snd_boom_cnt--;
       }
     }
-    else if(machineType == MCH_XEVIOUS) {
+#endif
+#ifdef XEVIOUS_H
+    if(machineType == MCH_XEVIOUS) {
       xevious *xeviousMachine = static_cast<xevious*>(currentMachine);
 
       // campioni gia' a 24kHz = sample rate galagino: 1 byte per campione
@@ -620,6 +636,7 @@ void Audio::namco_render_buffer(void) {
         xeviousMachine->snd_boom_cnt--;
       }
     }
+#endif
     valueToBuffer(i, value);
   }
 }
@@ -649,7 +666,7 @@ void Audio::namco_15xx_render_buffer(void) {
         value += snd15_vol[ch] * snd15_wave[ch][(snd15_cnt[ch] >> 15) & 0x1f];
       snd15_cnt[ch] += snd15_freq[ch];
     }
-
+#ifdef GAPLUS_H
     if (machineType == MCH_GAPLUS) {
       gaplus *gaplusMachine = static_cast<gaplus*>(currentMachine);
 
@@ -659,7 +676,7 @@ void Audio::namco_15xx_render_buffer(void) {
         gaplusMachine->snd_bang_cnt--;
       }
     }
-
+#endif
     // 8 voci x vol 15 x onda +/-8 = +/-960: dimezza per stare nel
     // contratto +/-512 di valueToBuffer
     valueToBuffer(i, value >> 1);
@@ -673,6 +690,7 @@ void Audio::generateSinusWave(int32_t amplitude, short* buffer, uint16_t length)
 }
 
 void Audio::bagman_render_buffer() {
+#if defined(ENABLE_BAGMAN)
   unsigned short duration = currentMachine->soundregs[0] + (currentMachine->soundregs[1] << 8);
   if (duration > 0)
     duration--;
@@ -710,9 +728,11 @@ void Audio::bagman_render_buffer() {
 
     valueToBuffer(i, value);
   }
+#endif // ENABLE_BAGMAN
 }
 
 void Audio::spaceinvaders_render_buffer(void) {
+#if defined(ENABLE_SPACE)
   // Space Invaders discrete audio (based on MAME mw8080bw_a.cpp)
   uint8_t p3 = currentMachine->soundregs[0]; // port 3: UFO(0) Shot(1) Explosion(2) InvaderDie(3) ExtPlay(4)
   uint8_t p5 = currentMachine->soundregs[1]; // port 5: Fleet1(0) Fleet2(1) Fleet3(2) Fleet4(3) UFOhit(4)
@@ -860,9 +880,11 @@ void Audio::spaceinvaders_render_buffer(void) {
 
     valueToBuffer(i, value);
   }
+#endif // ENABLE_SPACE
 }
 
 void Audio::galaxian_render_buffer(void) {
+#if defined(ENABLE_GALAXIAN) || defined(ENABLE_MOONCRESTA)
   // Galaxian discrete sound hardware emulation (MAME galaxian_a.cpp)
   // SOUND_CLOCK = 18.432MHz/6/2 = 1.536MHz
   //
@@ -968,6 +990,7 @@ void Audio::galaxian_render_buffer(void) {
 
     valueToBuffer(i, value);
   }
+#endif // ENABLE_GALAXIAN or ENABLE_MOONCRESTA
 }
 
 // ============================================================================
@@ -1223,6 +1246,7 @@ static int32_t ph_update_c25(int32_t &level, long &counter, bool bit80) {
 }
 
 void Audio::phoenix_render_buffer(void) {
+#if defined(ENABLE_PHOENIX)
   static const uint16_t TUNE_ROMANCE[] = {
     440, 0, 440, 0, 440, 0,        // A4 A4 A4
     440, 0, 392, 0, 349, 0,        // A4 G4 F4
@@ -1431,9 +1455,11 @@ void Audio::phoenix_render_buffer(void) {
     if (value < -512) value = -512;
     valueToBuffer(i, (short)value);
   }
+#endif // ENABLE_PHOENIX
 }
 
 void Audio::dkong3_render_buffer(void) {
+#if defined(ENABLE_DKONG3)
   dkong3 *dk3 = static_cast<dkong3*>(currentMachine);
   for (int i = 0; i < 64; i++) {
     short value = 0;
@@ -1443,13 +1469,14 @@ void Audio::dkong3_render_buffer(void) {
     }
     valueToBuffer(i, value);
   }
+#endif // ENABLE_DKONG3
 }
 
 void Audio::valueToBuffer(int index, short value) {
   if (muted) value = 0;
 
   // value is now in the range of +/- 512, so expand to +/- 15 bit
-  value = value * 64;
+  value = value * MASTER_VOLUME;
 
 #ifdef SND_DIFF
   // generate differential output

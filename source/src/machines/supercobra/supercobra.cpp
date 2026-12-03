@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_SUPERCOBRA
+
 #include "supercobra.h"
 
 unsigned char supercobra::opZ80(unsigned short Addr) {
@@ -469,3 +472,4 @@ void supercobra::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_SUPERCOBRA

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_VANGUARD
+
 #ifndef VANGUARD_H
 #define VANGUARD_H
 
@@ -48,3 +51,4 @@ private:
   unsigned long speech_addr = 0;
 };
 #endif
+#endif // ENABLE_VANGUARD

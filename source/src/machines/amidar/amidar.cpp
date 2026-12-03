@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_AMIDAR
+
 #include "amidar.h"
 
 // Amidar ROM is 16KB (0x0000-0x3FFF); reads above that return 0xFF.
@@ -162,3 +165,4 @@ void amidar::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_AMIDAR

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_TODRUAGA
+
 #ifndef TODRUAGA_H
 #define TODRUAGA_H
 
@@ -132,3 +135,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_TODRUAGA

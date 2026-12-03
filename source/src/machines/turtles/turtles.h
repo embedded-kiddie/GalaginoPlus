@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_TURTLES
+
 #ifndef TURTLES_H
 #define TURTLES_H
 
@@ -123,3 +126,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_TURTLES

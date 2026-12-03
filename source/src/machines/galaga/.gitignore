@@ -1,0 +1,8 @@
+*
+!.gitignore
+!galaga_sample_boom.h
+!galaga_starseed.h
+!galaga_dipswitches.h
+!galaga_logo.h
+!galaga.cpp
+!galaga.h

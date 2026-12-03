@@ -1,9 +1,15 @@
 #include "input.h"
 
+#if defined(GAMEPAD_INPUT)
+  #include "Gamepad.hpp"
+#endif
+
 void Input::init(char SingleMachine) {
   singleMachine = SingleMachine;
 #if defined(NUNCHUCK_INPUT)
   nunchuck.setup();
+#elif defined(GAMEPAD_INPUT)
+  GamepadSetup();
 #else
   pinMode(BTN_START_PIN, INPUT_PULLUP);
   #ifdef BTN_COIN_PIN
@@ -35,6 +41,8 @@ unsigned char Input::buttons_get(void) {
   unsigned char input_states = 0;
 #if defined(NUNCHUCK_INPUT)
   input_states = nunchuck.getInput();
+#elif defined(GAMEPAD_INPUT)
+  input_states = GamepadGetInput();
 #else
   // BUTTON_EXTRA controls menu exit/reset and must always follow START.
   // COIN remains available separately through startAndCoinState below.

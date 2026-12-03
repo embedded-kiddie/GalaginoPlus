@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_ROCNROPE
+
 #ifndef ROCNROPE_H
 #define ROCNROPE_H
 
@@ -127,3 +130,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_ROCNROPE

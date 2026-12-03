@@ -1,0 +1,5 @@
+*
+!.gitignore
+!mspacman_logo.h
+!mspacman.cpp
+!mspacman.h

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_SUPERCOBRA
+
 #ifndef SUPERCOBRA_H
 #define SUPERCOBRA_H
 
@@ -128,3 +131,4 @@ private:
 #endif
 };
 #endif
+#endif // ENABLE_SUPERCOBRA

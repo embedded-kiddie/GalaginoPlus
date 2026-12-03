@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_TIMEPLT
+
 #include "timeplt.h"
 
 unsigned char timeplt::opZ80(unsigned short Addr) {
@@ -475,3 +478,4 @@ void timeplt::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_TIMEPLT

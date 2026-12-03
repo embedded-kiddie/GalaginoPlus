@@ -1,0 +1,7 @@
+*
+!.gitignore
+!spaceinvaders_samples.h
+!spaceinvaders_dipswitches.h
+!spaceinvaders_logo.h
+!spaceinvaders.cpp
+!spaceinvaders.h

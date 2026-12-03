@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef ENABLE_GAPLUS
+
 #ifndef GAPLUS_H
 #define GAPLUS_H
 
@@ -164,3 +167,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_GAPLUS

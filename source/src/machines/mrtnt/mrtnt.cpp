@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_MRTNT
+
 #include "mrtnt.h"
 
 unsigned char mrtnt::opZ80(unsigned short Addr) {
@@ -113,3 +116,4 @@ const hiscore_region_S *mrtnt::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_MRTNT

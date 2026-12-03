@@ -1,0 +1,6 @@
+*
+!.gitignore
+!pengo_dipswitches.h
+!pengo_logo.h
+!pengo.cpp
+!pengo.h

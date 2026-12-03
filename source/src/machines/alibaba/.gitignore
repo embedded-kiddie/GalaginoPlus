@@ -1,0 +1,6 @@
+*
+!.gitignore
+!alibaba_dipswitches.h
+!alibaba_logo.h
+!alibaba.cpp
+!alibaba.h

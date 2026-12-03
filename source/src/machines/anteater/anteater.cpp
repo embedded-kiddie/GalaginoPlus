@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_ANTEATER
+
 #include "anteater.h"
 
 void anteater::reset() { 
@@ -435,3 +438,4 @@ void anteater::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS*sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_ANTEATER

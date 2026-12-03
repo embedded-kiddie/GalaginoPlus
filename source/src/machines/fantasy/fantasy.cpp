@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_FANTASY
+
 #include "fantasy.h"
 #include "fantasy_samples.h"
 
@@ -163,3 +166,4 @@ void fantasy::render_row(short strip) {
     }
   }
 }
+#endif // ENABLE_FANTASY

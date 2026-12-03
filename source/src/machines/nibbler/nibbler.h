@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_NIBBLER
+
 #ifndef NIBBLER_H
 #define NIBBLER_H
 
@@ -45,3 +48,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_NIBBLER

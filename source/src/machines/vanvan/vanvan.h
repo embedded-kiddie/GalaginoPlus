@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_VANVAN
+
 #ifndef VANVAN_H
 #define VANVAN_H
 
@@ -84,3 +87,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_VANVAN

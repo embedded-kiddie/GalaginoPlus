@@ -1,0 +1,6 @@
+*
+!.gitignore
+!mrtnt_dipswitches.h
+!mrtnt_logo.h
+!mrtnt.cpp
+!mrtnt.h

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_MSPACMAN
+
 #include "mspacman.h"
 
 static inline bool mspacman_is_disable_trap(unsigned short Addr) {
@@ -147,3 +150,4 @@ const unsigned long *mspacman::spriteRom(unsigned char flags, unsigned char code
 const unsigned short *mspacman::logo(void) {
   return mspacman_logo;
 }
+#endif // ENABLE_MSPACMAN

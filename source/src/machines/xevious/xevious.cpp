@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_XEVIOUS
+
 #include "xevious.h"
 
 // ============================================================================
@@ -726,3 +729,4 @@ const signed char *xevious::waveRom(unsigned char value) {
 const unsigned short *xevious::logo(void) {
   return xevious_logo;
 }
+#endif // ENABLE_XEVIOUS

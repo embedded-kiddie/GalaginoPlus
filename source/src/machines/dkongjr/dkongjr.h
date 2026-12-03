@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_DKONGJR
+
 #ifndef DKONGJR_H
 #define DKONGJR_H
 
@@ -44,3 +47,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_DKONGJR

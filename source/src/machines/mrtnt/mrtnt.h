@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_MRTNT
+
 #ifndef MRTNT_H
 #define MRTNT_H
 
@@ -42,3 +45,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_MRTNT

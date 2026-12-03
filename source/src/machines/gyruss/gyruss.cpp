@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_GYRUSS
+
 #include "gyruss.h"
 
 unsigned char gyruss::m6809_read(m6809_state *s, uint16_t addr) {
@@ -526,3 +529,4 @@ void gyruss::gameLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_GYRUSS

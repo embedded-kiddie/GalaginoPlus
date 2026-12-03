@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_GALAGA
+
 #ifndef GALAGA_H
 #define GALAGA_H
 
@@ -75,3 +78,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_GALAGA

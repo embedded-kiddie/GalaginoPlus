@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_DIGDUG
+
 #ifndef DIGDUG_H
 #define DIGDUG_H
 
@@ -67,3 +70,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_DIGDUG

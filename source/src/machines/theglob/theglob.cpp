@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_THEGLOB
+
 #include "theglob.h"
 
 void theglob::init(Input *input, unsigned short *framebuffer, sprite_S *spritebuffer, unsigned char *memorybuffer) {
@@ -176,3 +179,4 @@ const signed char *theglob::waveRom(unsigned char value) {
 const unsigned short *theglob::logo(void) {
   return theglob_logo;
 }
+#endif // ENABLE_THEGLOB

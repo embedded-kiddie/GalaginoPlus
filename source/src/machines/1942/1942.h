@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_1942
+
 #ifndef _1942_H
 #define _1942_H
 
@@ -68,3 +71,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_1942

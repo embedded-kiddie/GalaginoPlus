@@ -1,0 +1,14 @@
+*
+!.gitignore
+!dkong_sample_fall.h
+!dkong_sample_snapjaw.h
+!dkong_sample_roar.h
+!dkong_sample_stomp.h
+!dkong_sample_jump.h
+!dkong_sample_walk0.h
+!dkong_sample_walk1.h
+!dkong_sample_walk2.h
+!dkong_dipswitches.h
+!dkong_logo.h
+!dkong.cpp
+!dkong.h

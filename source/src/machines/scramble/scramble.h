@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_SCRAMBLE
+
 #ifndef SCRAMBLE_H
 #define SCRAMBLE_H
 
@@ -158,3 +161,4 @@ private:
 #endif
 };
 #endif
+#endif // ENABLE_SCRAMBLE

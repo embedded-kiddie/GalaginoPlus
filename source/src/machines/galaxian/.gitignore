@@ -1,0 +1,6 @@
+*
+!.gitignore
+!galaxian_logo.h
+!galaxian.cpp
+!galaxian.h
+!galaxian_dipswitches.h

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_PENGO
+
 #ifndef PENGO_H
 #define PENGO_H
 
@@ -54,3 +57,4 @@ protected:
 };
 
 #endif
+#endif // ENABLE_PENGO

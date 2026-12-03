@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_PENGO
+
 #include "pengo.h"
 
 unsigned char pengo::opZ80(unsigned short Addr) {
@@ -301,3 +304,4 @@ const signed char * pengo::waveRom(unsigned char value) {
 const unsigned short *pengo::logo(void) {
   return pengo_logo;
 }
+#endif // ENABLE_PENGO

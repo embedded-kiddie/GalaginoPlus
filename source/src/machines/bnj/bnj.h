@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_BNJ
+
 #ifndef BNJ_H
 #define BNJ_H
 
@@ -146,3 +149,4 @@ private:
 };
 
 #endif
+#endif // ENABLE_BNJ

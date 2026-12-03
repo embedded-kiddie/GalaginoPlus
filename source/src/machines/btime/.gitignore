@@ -1,0 +1,6 @@
+*
+!.gitignore
+!btime_dipswitches.h
+!btime_logo.h
+!btime.cpp
+!btime.h

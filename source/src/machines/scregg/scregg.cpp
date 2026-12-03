@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_SCREGG
+
 #include "scregg.h"
 
 // MAME hiscore.dat, entry shared by Scrambled Egg and Scregg.
@@ -204,3 +207,4 @@ void scregg::render_row(short row) {
   for (char col = 0; col < 30; col++) blit_tile(row, col);
   for (unsigned char i = 0; i < sprite_count; i++) blit_sprite(row, i);
 }
+#endif // ENABLE_SCREGG

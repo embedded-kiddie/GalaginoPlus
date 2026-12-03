@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_FROGGER
+
 #include "frogger.h"
 
 unsigned char frogger::opZ80(unsigned short Addr) {
@@ -432,3 +435,4 @@ void frogger::menuLeds(CRGB *leds) {
   memcpy(leds, menu_leds, NUM_LEDS*sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_FROGGER

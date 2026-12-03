@@ -1,0 +1,6 @@
+*
+!.gitignore
+!gaplus_dipswitches.h
+!gaplus_logo.h
+!gaplus.cpp
+!gaplus.h

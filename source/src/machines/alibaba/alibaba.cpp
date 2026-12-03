@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_ALIBABA
+
 #include "alibaba.h"
 
 unsigned char alibaba::opZ80(unsigned short Addr) {
@@ -349,3 +352,4 @@ void alibaba::render_row(short row) {
 const unsigned short *alibaba::logo(void) {
   return alibaba_logo;
 }
+#endif // ENABLE_ALIBABA

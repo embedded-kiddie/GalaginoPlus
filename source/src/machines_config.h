@@ -1,0 +1,54 @@
+#ifndef _MACHINES_CONFIG_H_
+#define _MACHINES_CONFIG_H_
+
+// disable e.g. if roms are missing
+//#define ENABLE_1942
+//#define ENABLE_ALIBABA
+//#define ENABLE_AMIDAR
+//#define ENABLE_ANTEATER
+//#define ENABLE_BAGMAN
+//#define ENABLE_BNJ
+//#define ENABLE_BOMBJACK
+//#define ENABLE_BTIME
+//#define ENABLE_CIRCUSC
+//#define ENABLE_CRUSH
+//#define ENABLE_DIGDUG
+//#define ENABLE_DKONG
+//#define ENABLE_DKONG3
+//#define ENABLE_DKONGJR
+//#define ENABLE_EYES
+//#define ENABLE_FANTASY
+//#define ENABLE_FROGGER
+//#define ENABLE_GALAGA
+//#define ENABLE_GALAXIAN
+//#define ENABLE_GAPLUS
+//#define ENABLE_GYRUSS
+//#define ENABLE_LADYBUG
+//#define ENABLE_LIZWIZ
+//#define ENABLE_MAPPY
+//#define ENABLE_MOONCRESTA
+//#define ENABLE_MRDO
+//#define ENABLE_MRTNT
+//#define ENABLE_MSPACMAN
+//#define ENABLE_NIBBLER
+//#define ENABLE_PACMAN
+//#define ENABLE_PBACTION
+//#define ENABLE_PENGO
+//#define ENABLE_PHOENIX
+//#define ENABLE_POOYAN
+//#define ENABLE_ROCNROPE
+//#define ENABLE_SCRAMBLE
+//#define ENABLE_SCREGG
+//#define ENABLE_SPACE
+//#define ENABLE_STARFORCE
+//#define ENABLE_SUPERCOBRA
+//#define ENABLE_THEGLOB
+//#define ENABLE_TIMEPLT
+//#define ENABLE_TODRUAGA
+//#define ENABLE_TURTLES
+//#define ENABLE_TUTANKHM
+//#define ENABLE_VANGUARD
+//#define ENABLE_VANVAN
+//#define ENABLE_XEVIOUS
+
+#endif // _MACHINES_CONFIG_H_

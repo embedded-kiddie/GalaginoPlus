@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef  ENABLE_DKONG3
+
 #include "dkong3.h"
 
 // ---------------------------------------------------------------------------
@@ -558,3 +561,4 @@ const hiscore_region_S *dkong3::hiscoreRegions(unsigned char *count) {
   *count = sizeof(regions) / sizeof(regions[0]);
   return regions;
 }
+#endif // ENABLE_DKONG3

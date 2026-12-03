@@ -1,0 +1,6 @@
+*
+!.gitignore
+!bagman_dipswitches.h
+!bagman_logo.h
+!bagman.cpp
+!bagman.h

@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_EYES
+
 #include "eyes.h"
 
 unsigned char eyes::opZ80(unsigned short Addr) {
@@ -117,3 +120,4 @@ const signed char * eyes::waveRom(unsigned char value) {
 const unsigned short *eyes::logo(void) {
   return eyes_logo;
 }
+#endif // ENABLE_EYES

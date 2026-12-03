@@ -1,3 +1,6 @@
+#include "../../machines_config.h"
+#ifdef	ENABLE_BOMBJACK
+
 #include "bombjack.h"
 
 void bombjack::reset() {
@@ -528,3 +531,4 @@ void bombjack::menuLeds(CRGB *leds)
   memcpy(leds, menu_leds, NUM_LEDS * sizeof(CRGB));
 }
 #endif
+#endif // ENABLE_BOMBJACK

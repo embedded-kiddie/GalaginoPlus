@@ -69,7 +69,9 @@ Audio audio = Audio();
 Video video = Video();
 Input input = Input();
 Menu menu = Menu();
-Hiscore hiscore = Hiscore();
+#ifdef  ENABLE_HISCORE
+  Hiscore hiscore = Hiscore();
+#endif
 #ifdef LED_PIN
   Led led = Led();
 #endif
@@ -83,7 +85,8 @@ bool doReset = false;
 
 void setup() {
   Serial.begin(115200);
-  Serial.println("Galagino"); 
+  while (millis() < 1000);
+  Serial.println("Galagino");
 
   Serial.print("ESP-IDF "); 
   Serial.println(ESP_IDF_VERSION, HEX); 
@@ -103,7 +106,7 @@ void setup() {
   sprite_buffer = (sprite_S*)malloc(128 * sizeof(sprite_S));
   memory = (uint8_t *)malloc(RAMSIZE);
   currentMachine = machines[0];
-  
+
   for (int i = 0; i < machinesCount; i++)
     machines[i]->init(&input, frame_buffer, sprite_buffer, memory);
 
@@ -119,7 +122,9 @@ void setup() {
 #endif
 
   menu.init(&input, machines, machinesCount, frame_buffer);
+#ifdef  ENABLE_HISCORE
   hiscore.init();
+#endif
 #ifdef LED_PIN
   led.init();
 #endif
@@ -158,15 +163,21 @@ void updateAudioVideo(void) {
         
       // start new machine
       emulation_start();
+#ifdef  ENABLE_HISCORE
       hiscore.start(currentMachine);
+#endif
     }
     currentMachine->prepare_frame();
+#ifdef  ENABLE_HISCORE
     hiscore.frame();
+#endif
   }
 
   if (doReset || menu.attract_gameTimeout()) {
     // stop current machine. Save high scores first: stopping resets the machine RAM
+#ifdef  ENABLE_HISCORE
     hiscore.stop();
+#endif
     emulation_stop();
     video.flipReset(currentMachine->videoFlipY(), currentMachine->videoFlipX());
 

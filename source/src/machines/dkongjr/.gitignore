@@ -1,0 +1,5 @@
+*
+!.gitignore
+!dkongjr_logo.h
+!dkongjr.cpp
+!dkongjr.h
