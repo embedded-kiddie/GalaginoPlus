@@ -26,6 +26,7 @@ echo --------- Convert all ---------
 ./conv_dkong3.sh
 ./conv_dkongjr.sh
 ./conv_eyes.sh
+./conv_fantasy.sh
 ./conv_frogger.sh
 ./conv_galaga.sh
 ./conv_galaxian.sh
@@ -55,9 +56,8 @@ echo --------- Convert all ---------
 ./conv_todruaga.sh
 ./conv_turtles.sh
 ./conv_tutankhm.sh
-./conv_vanvan.sh
 ./conv_vanguard.sh
-./conv_fantasy.sh
+./conv_vanvan.sh
 ./conv_xevious.sh
 
 

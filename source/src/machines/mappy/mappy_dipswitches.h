@@ -1,7 +1,7 @@
 #ifndef _mappy_dipswitches_h_
 #define _mappy_dipswitches_h_
 
-// DSW1 (58XX #1 porte 22-29), attivo basso — default MAME 0xFF:
+// DSW1 (58XX #1 porte 22-29), attivo basso â€” default MAME 0xFF:
 // bit0-2 difficolta' (7=Rank A ... 0=Rank H), bit3-4 Coin B (0x18=1C1C),
 // bit5 demo sounds (0x20=on), bit6 rack test (0x40=off), bit7 freeze (0x80=off)
 #define MAPPY_DSW1  0xFF
